@@ -1,29 +1,29 @@
 # Spanish translations for kteatime.po package.
-# Copyright (C) 2003-2025 This file is copyright:
+# Copyright (C) 2003-2026 This file is copyright:
 # This file is distributed under the same license as the kteatime package.
 #
-# SPDX-FileCopyrightText: 2003, 2005, 2007, 2008 Eduardo Sanchez <kde@sombragris.org>
-# SPDX-FileCopyrightText: 2004, 2008, 2009 Jaime Robles <jaime@kde.org>
+# SPDX-FileCopyrightText: 2003, 2005, 2007-2008 Eduardo Sanchez <kde@sombragris.org>
+# SPDX-FileCopyrightText: 2004, 2008-2009 Jaime Robles <jaime@kde.org>
 # SPDX-FileCopyrightText: 2004 Eduardo Sanchez <ibvm@cbvm.edu.py>
 # SPDX-FileCopyrightText: 2005 Eduardo Sanchez <lists@sombragris.org>
 # SPDX-FileCopyrightText: 2006 Santiago Fernandez Sancho <santi@kde-es.org>
 # SPDX-FileCopyrightText: 2006 Pablo de Vicente <pablo.devicente@gmail.com>
 # SPDX-FileCopyrightText: 2009 Cristina Yenyxe Gonzalez Garcia <the.blue.valkyrie@gmail.com>
-# SPDX-FileCopyrightText: 2010, 2018, 2019, 2021, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2010, 2018-2019, 2021, 2025-2026 Eloy Cuadra <ecuadra@eloihr.net>
 # SPDX-FileCopyrightText: 2014 Javier Vinal <fjvinal@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kteatime\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-28 00:49+0000\n"
-"PO-Revision-Date: 2025-05-18 14:30+0100\n"
+"PO-Revision-Date: 2026-12-09 00:49+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 20.12.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: src/main.cpp:27
@@ -34,7 +34,7 @@ msgstr "KTeaTime"
 #: src/main.cpp:29
 #, kde-format
 msgid "KDE utility for making a fine cup of tea."
-msgstr "Utilidad de KDE para hacer una estupenda taza de té."
+msgstr "Utilidad de KDE para preparar una estupenda taza de té."
 
 #: src/main.cpp:31
 #, kde-format
@@ -301,7 +301,7 @@ msgstr ")"
 #: src/tealistmodel.cpp:105
 #, kde-format
 msgid "Unnamed Tea"
-msgstr "Té anónimo"
+msgstr "Té sin nombre"
 
 #: src/timeedit.cpp:39
 #, kde-format
@@ -398,7 +398,7 @@ msgstr "%1 (%2)"
 #: src/toplevel.cpp:288 src/toplevel.cpp:390
 #, kde-format
 msgid "The Tea Cooker"
-msgstr "La tetera"
+msgstr "Tetera"
 
 #: src/toplevel.cpp:294
 #, kde-format
@@ -414,4 +414,4 @@ msgstr "¡%1 está listo desde hace %2!"
 #, kde-format
 msgctxt "%1 is the time, %2 is the name of the tea"
 msgid "%1 left for %2."
-msgstr "faltan %1 para %2."
+msgstr "faltan %1 para el %2."
