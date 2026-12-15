@@ -52,6 +52,7 @@
   <name xml:lang="sv">Tekokaren</name>
   <name xml:lang="tr">K Çay Saati</name>
   <name xml:lang="uk">KTeaTime</name>
+  <name xml:lang="uz">KTeaTime</name>
   <name xml:lang="zh-CN">KTeaTime</name>
   <name xml:lang="zh-TW">KTeaTime</name>
   <summary>Tea Cooker</summary>
@@ -100,6 +101,7 @@
   <summary xml:lang="tr">Çaycı</summary>
   <summary xml:lang="ug">چايچى</summary>
   <summary xml:lang="uk">Програма для заварювання чаю</summary>
+  <summary xml:lang="uz">Çoy damlagiç</summary>
   <summary xml:lang="zh-CN">煮茶器</summary>
   <summary xml:lang="zh-TW">煮茶器</summary>
   <description>
@@ -129,7 +131,7 @@
     <p xml:lang="ka">KTeaTime ჩაის მოსადუღებელი მოსახერხებელი ტაიმერია. აღარ მოგიწევთ, მიხვდეთ, თქვენს ჩაის რამდენი ხანი სჭირდება მოდუღება. უბრალოდ აირჩიეთ, რომელი ტიპის ჩაი გაქვთ და პროგრამა თვითონ გაგაფრთხილებთ, როცა ჩაი მზად იქნება.</p>
     <p xml:lang="ko">KTeaTime은 차를 끓일 때 사용할 수 있는 타이머입니다. 차가 다 우러날 때까지 시간을 기억하지 않아도 됩니다. 끓일 차 종류를 선택한 다음 다 우러났을 때 알려 줍니다.</p>
     <p xml:lang="lt">KTeaTime yra patogus arbatos mirkymo laikmatis. Jums daugiau nebereikės spėlioti, kiek laiko užtruks, kol arbata bus paruošta. Tiesiog, pasirinkite arbatos tipą ir programa jums praneš, kai jūsų arbata bus paruošta gerti.</p>
-    <p xml:lang="lv">„KTeaTime“ ir noderīgs taimeris tējas pagatavošanai. Jums vairs nevajadzēs mēģināt uzminēt, cik ilgi jāgaida līdz tēja ir gatava. Vienkārši norādīt gatavojamo tēju, bet programma brīdinās, kad tā ir gatava baudīšanai.</p>
+    <p xml:lang="lv">„KTeaTime“ ir noderīgs taimeris tējas pagatavošanai. Jums vairs nevajadzēs mēģināt uzminēt, cik ilgi jāgaida, līdz tēja būs gatava. Vienkārši izvēlieties tējas veidu, un programma paziņos, kad tā ir gatava baudīšanai.</p>
     <p xml:lang="nl">KTeaTime is een handige tijdklok voor het zetten van thee. U hoeft niet langer te gokken wanneer uw thee sterk genoeg is. Selecteer de theesoort en een waarschuwing verschijnt wanneer de thee klaar is om opgedronken te worden.</p>
     <p xml:lang="nn">KTeaTime er ein nyttig tidtakar når du skal la te trekkja. No treng du ikkje lenger gjetta kor lang tid det tar før teen er klar. Berre vel kva type te du har, og du vert varsla når teen er ferdigtrekt.</p>
     <p xml:lang="pl">KTeaTime jest poręcznym czasomierzem do zaparzania herbaty. Nigdy więcej nie będziesz musiał zgadywać ile jeszcze czasu potrzebuje twoja herbata. Po prostu wybierz rodzaj herbaty, którą posiadasz, a program powiadomi cię kiedy kiedy będzie gotowa do picia.</p>
@@ -147,6 +149,7 @@
     <p xml:lang="sv">Tekokaren är ett praktiskt tidur för att brygga te. Du behöver inte längre gissa hur länge det tar innan ditt te är klart. Välj helt enkelt vilken typ av te du använder, och tekokaren talar om för dig när det är klart att dricka.</p>
     <p xml:lang="tr">K Çay Saati, çay demlemek için bir araçtır. Artık çayınızın ne kadar zaman sonra hazır olacağını tahmin etmenize gerek yok. Basitçe çayınızı seçin ve içmeye hazır olduğunda KTeaTime sizi ikaz etsin.</p>
     <p xml:lang="uk">KTeaTime — це зручний таймер для заварювання чаю. Вам більше не доведеться вгадувати час, коли ваш чай буде готовим. Просто виберіть сорт чаю, і програма повідомить вам, коли чай можна буде пити.</p>
+    <p xml:lang="uz">KTeaTime — çoy damlaş uçun qulay taymer. Endi çoyingiz qança vaqtda tayyor bölişini taxmin qilişingizga hojat yöq. Şunçaki çoy turini tanlang va u içişga tayyor bölganda sizni ogohlantiradi.</p>
     <p xml:lang="zh-CN">KTeaTime 是一个实用的煮茶定时器。您再也不用猜何时茶已完成。只要选择您拥有的茶的类型，它将会提醒您何时茶可以享用。</p>
     <p xml:lang="zh-TW">KTeaTime 是煮茶用的計時器。您不再需要猜測您的茶要煮或泡多久。只要選擇茶的種類，時間到它就會提醒你。</p>
   </description>
